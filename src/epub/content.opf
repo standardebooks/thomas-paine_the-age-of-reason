@@ -47,7 +47,7 @@
 		<meta property="authority" refines="#subject-3">LCSH</meta>
 		<meta property="term" refines="#subject-3">sh85111520</meta>
 		<meta property="schema:genre">Philosophy</meta>
-		<dc:abstract>Paine argues against the legitimacy of the Bible and institutional religion.</dc:abstract>
+		<meta property="schema:abstract">Paine argues against the legitimacy of the Bible and institutional religion.</meta>
 		<dc:description>
 			&lt;p&gt;&lt;i&gt;The Age of Reason&lt;/i&gt; is an important work in the American Deist movement. &lt;a href="https://standardebooks.org/ebooks/thomas-paine"&gt;Paine&lt;/a&gt; worked on it continually for more than a decade, publishing it in three parts from 1794 through 1807. It quickly became a best-seller in post-Revolution America, spurring a revival in Deism as an alternative to the prevailing Christian influence.&lt;/p&gt;
 			&lt;p&gt;In clear, simple, and often funny language, Paine attempts to dissect the Bible’s supposed inaccuracies and hypocrisies. He portrays the Bible as a human construct, full of illogic, errors, and internal inconsistencies, as opposed to it being a text born of divine inspiration. On those arguments he pivots to decrying not just Christianity, but organized religion as a whole, as a human invention created to terrorize and enslave. Instead of accepting organized religion, he states that “his mind is his own church” and that man must embrace reason.&lt;/p&gt;
