@@ -75,7 +75,7 @@
 		<meta property="role" refines="#author" scheme="marc:relators">ann</meta>
 		<meta property="role" refines="#author" scheme="marc:relators">aut</meta>
 		<dc:contributor id="editor">Moncure Daniel Conway</dc:contributor>
-		<meta property="file-as" refines="#editor">Conway, Moncure Danile</meta>
+		<meta property="file-as" refines="#editor">Conway, Moncure Daniel</meta>
 		<link href="https://en.wikipedia.org/wiki/Moncure_D._Conway" refines="#editor" rel="schema:sameAs"/>
 		<link href="https://id.loc.gov/authorities/names/n79083932.html" refines="#editor" rel="schema:sameAs"/>
 		<meta property="role" refines="#editor" scheme="marc:relators">ann</meta>
@@ -92,6 +92,7 @@
 		<dc:contributor id="transcriber-2">David Widger</dc:contributor>
 		<meta property="file-as" refines="#transcriber-2">Widger, David</meta>
 		<link href="https://id.loc.gov/authorities/names/no2011017869.html" refines="#transcriber-2" rel="schema:sameAs"/>
+		<link href="https://www.gutenberg.net.au/widger/home.html" refines="#transcriber-2" rel="schema:url"/>
 		<meta property="role" refines="#transcriber-2" scheme="marc:relators">trc</meta>
 		<dc:contributor id="sponsor">Threadable</dc:contributor>
 		<meta property="file-as" refines="#sponsor">Threadable</meta>
