@@ -38,12 +38,12 @@
 		<meta property="file-as" refines="#fulltitle">Age of Reason, The</meta>
 		<meta property="title-type" refines="#fulltitle">expanded</meta>
 		<dc:subject id="subject-1">Philosophy and religion</dc:subject>
-		<dc:subject id="subject-2">Political science</dc:subject>
-		<dc:subject id="subject-3">Rationalism</dc:subject>
 		<meta property="authority" refines="#subject-1">LCSH</meta>
 		<meta property="term" refines="#subject-1">sh85100999</meta>
+		<dc:subject id="subject-2">Political science</dc:subject>
 		<meta property="authority" refines="#subject-2">LCSH</meta>
 		<meta property="term" refines="#subject-2">sh85104440</meta>
+		<dc:subject id="subject-3">Rationalism</dc:subject>
 		<meta property="authority" refines="#subject-3">LCSH</meta>
 		<meta property="term" refines="#subject-3">sh85111520</meta>
 		<meta property="schema:genre">Philosophy</meta>
